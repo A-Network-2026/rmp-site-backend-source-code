@@ -1,3 +1,5 @@
+> **Archived.** This is a June 2026 snapshot of the backend. It is **not** the backend that runs today, which is developed in a private repository. The maintained, public code of A Network (node, verification, command-line wallet, SDKs) is in [A-Network-2026/anet-chain](https://github.com/A-Network-2026/anet-chain).
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=220&section=header&text=A-Network&fontSize=54&fontAlignY=38&desc=WEB2_SESSION_MINING%20%7C%20WEB3_UTILITY_TOKEN%20%7C%20WEB4_LAYER1_PATH&descFontSize=18&fontColor=FFFFFF&stroke=FFFFFF&strokeWidth=1" alt="A-Network banner" />
   <img src="docs/play-feature-graphic.png" alt="A-Network feature graphic" width="100%" />
